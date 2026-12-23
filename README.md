@@ -22,3 +22,5 @@ Static Neo-Brutalist landing hub and AI/Search discovery index for [minh27ten](h
 - `llms.txt`: Structured summary for AI answer engines and software indexers.
 - `robots.txt`: Crawler policy allowing Googlebot, OAI-SearchBot, GPTBot, and PerplexityBot.
 - `sitemap.xml`: XML sitemap pointing to `/` and `/llms.txt`.
+
+[![As seen on Open Source Alternatives](https://www.opensourcealternatives.to/badge-osa.svg)](https://www.opensourcealternatives.to)

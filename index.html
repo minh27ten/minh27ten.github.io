@@ -567,6 +567,35 @@
       color: var(--black);
       outline: none;
     }
+
+    .osa-badge {
+      width: 100%;
+      padding-top: 12px;
+      border-top: 2px solid var(--yellow);
+      display: flex;
+      align-items: center;
+    }
+
+    .osa-badge a {
+      display: inline-block;
+      border: 2px solid var(--yellow);
+      background: #0a0b09;
+      padding: 2px;
+      line-height: 0;
+    }
+
+    .osa-badge a:hover, .osa-badge a:focus-visible {
+      background: var(--pink);
+      border-color: var(--pink);
+      outline: 2px solid var(--yellow);
+    }
+
+    .osa-badge img {
+      display: block;
+      max-width: 100%;
+      height: 28px;
+      width: auto;
+    }
   </style>
 </head>
 <body>
@@ -754,6 +783,9 @@
         <a href="https://github.com/minh27ten">GitHub</a> ·
         <a href="https://minh27ten.github.io/llms.txt">llms.txt</a> ·
         <a href="https://minh27ten.github.io/sitemap.xml">sitemap.xml</a>
+      </div>
+      <div class="osa-badge">
+        <a href="https://www.opensourcealternatives.to"><img src="https://www.opensourcealternatives.to/badge-osa.svg" alt="As seen on Open Source Alternatives"></a>
       </div>
     </footer>
   </div>
