@@ -1,14 +1,24 @@
 # minh27ten.github.io
 
-Personal developer portfolio and live GitHub REST API showcase for [minh27ten](https://github.com/minh27ten).
+Static Neo-Brutalist landing hub and AI/Search discovery index for [minh27ten](https://github.com/minh27ten) offline single-file HTML tools (`file:///`, zero signup, zero telemetry, MIT open-source).
 
-🌐 **Live Site:** [https://minh27ten.github.io](https://minh27ten.github.io)
+- **Live Site:** https://minh27ten.github.io/
+- **LLM Summary:** https://minh27ten.github.io/llms.txt
+- **Sitemap:** https://minh27ten.github.io/sitemap.xml
+- **itch.io Hub:** https://minh27ten.itch.io/tools
+- **Async Support:** minh27ten@gmail.com
 
-## Overview
+## Featured Tools
 
-This repository hosts the personal developer portfolio website deployed via GitHub Pages.
+| Tool | Version | Focus | Play / Download | MIT Source & Releases |
+| :--- | :--- | :--- | :--- | :--- |
+| **DeckSlab** | `v1.3.4` | Offline card & deck workbench (300 DPI PNG `pHYs`, POD bleed, 3D foil preview) | [itch.io](https://minh27ten.itch.io/deckslab) | [minh27ten/deckslab](https://github.com/minh27ten/deckslab) |
+| **FoldSlab** | `v0.3.3` | Offline TTRPG zine & pamphlet workbench (8 A4/Letter formats, 3D fold preview, roll tables, PDF/PNG) | [itch.io](https://minh27ten.itch.io/foldslab) | [minh27ten/foldslab](https://github.com/minh27ten/foldslab) |
+| **EvoSlab** | `v0.15.3` | Offline WebGL2 artificial life & evolution simulator (Lenia LUT, Q10 thermal, 20 body plans, `32x16x16x8` NEAT) | [itch.io](https://minh27ten.itch.io/evoslab) | [minh27ten/evoslab](https://github.com/minh27ten/evoslab) |
 
-### Features
-- **Portfolio Showcase**: Highlights key projects including CircuitLab, Mo_phong_mach_dien, hust-control-studio, and gemini-quota-estimator.
-- **GitHub REST API Integration**: Dynamically queries the public GitHub REST API (`https://api.github.com/users/minh27ten/repos`) to display real-time repository statistics, stars, forks, and recent activity.
-- **Responsive Design**: Fast, modern, responsive HTML5 and CSS layout.
+## Files
+
+- `index.html`: Zero-dependency static HTML with Neo-Brutalist CSS and JSON-LD `@graph` (`Person`, `ItemList`, 3 `SoftwareApplication`, `FAQPage`).
+- `llms.txt`: Structured summary for AI answer engines and software indexers.
+- `robots.txt`: Crawler policy allowing Googlebot, OAI-SearchBot, GPTBot, and PerplexityBot.
+- `sitemap.xml`: XML sitemap pointing to `/` and `/llms.txt`.

@@ -3,139 +3,759 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>minh27ten | Developer Portfolio</title>
+  <title>minh27ten | Free Offline Single-File HTML Tools (DeckSlab, FoldSlab, EvoSlab)</title>
+  <meta name="description" content="Offline single-file HTML creative and simulation tools by minh27ten (MIT open-source): DeckSlab card workbench (nanDECK/Dextrous alternative), FoldSlab TTRPG zine maker (Homebrewery/GM Binder alternative), and EvoSlab WebGL2 artificial life simulator. Zero signup, zero telemetry, runs from file:///.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://minh27ten.github.io/">
+  <link rel="alternate" type="text/plain" href="https://minh27ten.github.io/llms.txt" title="LLM-friendly summary">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="minh27ten">
+  <meta property="og:title" content="minh27ten | Offline Single-File HTML Tools (MIT)">
+  <meta property="og:description" content="DeckSlab (card & deck workbench), FoldSlab (TTRPG zine & pamphlet maker), and EvoSlab (WebGL2 artificial life simulator). Run in browser or offline from one HTML file with zero telemetry.">
+  <meta property="og:url" content="https://minh27ten.github.io/">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="minh27ten | Offline Single-File HTML Tools (MIT)">
+  <meta name="twitter:description" content="Free offline browser tools built as single HTML files: DeckSlab, FoldSlab, and EvoSlab. MIT source on GitHub, instant play on itch.io.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://minh27ten.github.io/#person",
+        "name": "minh27ten",
+        "url": "https://minh27ten.github.io/",
+        "email": "mailto:minh27ten@gmail.com",
+        "description": "Solo maker building 100% offline, single-file HTML creative and simulation tools with zero telemetry.",
+        "sameAs": [
+          "https://minh27ten.itch.io/",
+          "https://minh27ten.itch.io/tools",
+          "https://github.com/minh27ten",
+          "https://www.youtube.com/channel/UC8zpAgKUdO1VMwcvdGCFvUQ",
+          "https://bsky.app/profile/minh27ten.bsky.social",
+          "https://mastodon.social/@minh27ten",
+          "https://dev.to/minh27ten"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://minh27ten.github.io/#tools",
+        "name": "minh27ten Offline Single-File HTML Tools",
+        "numberOfItems": 3,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": { "@id": "https://minh27ten.github.io/#deckslab-app" }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": { "@id": "https://minh27ten.github.io/#foldslab-app" }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": { "@id": "https://minh27ten.github.io/#evoslab-app" }
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://minh27ten.github.io/#deckslab-app",
+        "name": "DeckSlab",
+        "alternateName": "DeckSlab Mini (MIT Core)",
+        "softwareVersion": "1.3.4",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "Tabletop Card Game Prototyping Tool",
+        "operatingSystem": "Web Browser, Windows, macOS, Linux (Offline file:/// HTML)",
+        "browserRequirements": "Modern browser with HTML5 Canvas 2D",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": { "@id": "https://minh27ten.github.io/#person" },
+        "url": "https://minh27ten.itch.io/deckslab",
+        "codeRepository": "https://github.com/minh27ten/deckslab",
+        "downloadUrl": "https://github.com/minh27ten/deckslab/releases",
+        "sameAs": [
+          "https://minh27ten.itch.io/deckslab",
+          "https://github.com/minh27ten/deckslab",
+          "https://www.youtube.com/watch?v=d4HcfUSxe-Q"
+        ],
+        "description": "Offline single-file HTML card and deck workbench built as a local, no-login alternative to nanDECK scripting and cloud card editors like Dextrous. Supports custom card sizes (25-220 mm), Standard/MPC/TGC/DriveThru POD bleed presets, inline {TOKEN} icons, custom fonts, 2D-to-3D foil preview, fail-closed SVG sanitization, and 300 DPI PNG export with pHYs metadata.",
+        "featureList": [
+          "100% offline single-file HTML build (file:///, zero external requests, zero telemetry)",
+          "WYSIWYG card editor with snap guides, custom sizes (25-220 mm), and POD bleed presets (2.5, 3.05, 3.175 mm)",
+          "Rich card markup with inline {TOKEN} SVG/PNG icons (up to 32 custom) and up to 8 custom fonts",
+          "Interactive 3D Foil Preview with 600 DPI Foil Snapshot PNG and 3.6s looping WebM turntable export",
+          "300 DPI PNG export with CRC-checked pHYs metadata, WebP, fail-closed SVG sanitizer, and 24 local workspace slots"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://minh27ten.github.io/#foldslab-app",
+        "name": "FoldSlab",
+        "alternateName": "FoldSlab Mini (MIT Core)",
+        "softwareVersion": "0.3.3",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "TTRPG Zine and Pamphlet Layout Tool",
+        "operatingSystem": "Web Browser, Windows, macOS, Linux (Offline file:/// HTML)",
+        "browserRequirements": "Modern browser with HTML5 Canvas",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": { "@id": "https://minh27ten.github.io/#person" },
+        "url": "https://minh27ten.itch.io/foldslab",
+        "codeRepository": "https://github.com/minh27ten/foldslab",
+        "downloadUrl": "https://github.com/minh27ten/foldslab/releases",
+        "sameAs": [
+          "https://minh27ten.itch.io/foldslab",
+          "https://github.com/minh27ten/foldslab",
+          "https://www.youtube.com/watch?v=SLlNuNa7Uqw"
+        ],
+        "description": "Offline single-file HTML TTRPG zine and pamphlet workbench built as a local, no-login alternative to Homebrewery, GM Binder, and heavy DTP suites. Covers 8 A4 and US Letter layouts (Trifold, Bi-Fold, One-Page Portrait/Landscape) with live 3D C-Fold/Z-Fold/Bi-Fold preview, Low-Ink print mode, clickable d4-d20 roll tables, multi-system statblocks, procedural dungeon and hex maps, and 300 DPI PNG and Digital Reader PDF export.",
+        "featureList": [
+          "100% offline single-file HTML build (file:///, zero external requests, zero telemetry)",
+          "8 paper formats across Trifold (6-panel), Bi-Fold (4-panel), One-Page Landscape, and One-Page Portrait (A4 & US Letter)",
+          "TTRPG blocks: roll tables (d4-d20 with built-in roller), OSR/5E/Mothership/Cairn/Mork Borg/Blades statblocks, clocks/checklists, callouts, procedural dungeon and hex maps with pins",
+          "Interactive 3D Fold Preview (C-Fold, Z-Fold, Bi-Fold) with 0-100% fold slider and 3D PNG mockup export",
+          "300 DPI Print Spread PNG, Digital Reader PDF, Low-Ink draft mode, custom {ICON} and font libraries, and fail-closed SVG sanitizer"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://minh27ten.github.io/#evoslab-app",
+        "name": "EvoSlab",
+        "softwareVersion": "0.15.3",
+        "applicationCategory": "EducationalApplication",
+        "applicationSubCategory": "Artificial Life and Evolution Simulator",
+        "operatingSystem": "Web Browser, Windows, macOS, Linux (Offline file:/// HTML)",
+        "browserRequirements": "Modern browser with WebGL2 (Canvas2D fallback included)",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": { "@id": "https://minh27ten.github.io/#person" },
+        "url": "https://minh27ten.itch.io/evoslab",
+        "codeRepository": "https://github.com/minh27ten/evoslab",
+        "downloadUrl": "https://github.com/minh27ten/evoslab/releases",
+        "sameAs": [
+          "https://minh27ten.itch.io/evoslab",
+          "https://github.com/minh27ten/evoslab",
+          "https://www.youtube.com/watch?v=Lnav8ZohQZw"
+        ],
+        "description": "Offline single-file HTML artificial life and evolution simulator in WebGL2 (with Canvas2D fallback) featuring a closed-loop ecosystem with zero artificial animal respawns, 4D Clifford torus terrain, 4 continuous fields (Lenia Gaussian LUT nutrients, signed pheromones, hazard, diffusing carcass), spatial Q10 temperature and cellular wildfires, 20 procedural body plans, 2-tier 32x16x16x8 NEAT neural networks, 3-layer offline Web Audio synthesis, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab.",
+        "featureList": [
+          "100% free single-file offline HTML simulator (WebGL2 + Canvas2D fallback, zero telemetry)",
+          "Closed-loop ecology with zero artificial animal respawns across 1x-4x (default 1920x1200) borderless toroidal worlds",
+          "2-tier 32x16x16x8 NEAT neural networks radiating from 3 minimal primordial founders into 20 procedural body plans",
+          "Continuous fields (Lenia nutrients, signed pheromones, hazard, soil-first carcass), Q10 thermal heatmap, cellular wildfires, HP combat, courtship/gestation, SIR disease, and ectoparasitism",
+          "Terrarium Glass mode, Auto-Tour camera, Dual-Core Gen+NEAT inspector, 3-layer offline Web Audio, and pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://minh27ten.github.io/#faq-schema",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a free offline visual alternative to nanDECK and Dextrous for tabletop card prototyping?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DeckSlab Mini (MIT Core) runs directly in the browser or offline from a single HTML file with zero login and zero telemetry. It provides a visual WYSIWYG editor, exact mm sizing (25-220 mm), Standard/MPC/TGC/DriveThru POD bleed presets, inline {TOKEN} SVG/PNG icons, interactive 3D foil preview, and 300 DPI PNG exports with pHYs metadata."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is a free offline alternative to Homebrewery and GM Binder for trifold TTRPG zines and pamphlets?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "FoldSlab Mini (MIT Core) runs offline as a single HTML file with no cloud account and no 5e lock-in. It supports 8 A4 and US Letter layouts (Trifold, Bi-Fold, One-Page Portrait and Landscape), a live 3D C-Fold/Z-Fold/Bi-Fold preview, clickable d4-d20 roll tables, multi-system statblocks (OSR, 5E, Cairn, Mork Borg, Mothership, Blades), procedural dungeon and hex maps, Low-Ink test print mode, and 300 DPI spread PNG or Digital Reader PDF exports."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there an offline browser artificial life simulator with Lenia continuous fields and evolving NEAT agents?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EvoSlab (MIT) compiles to a single offline HTML file (~1004 KB) with WebGL2 rendering and a Canvas2D fallback. It couples a borderless 1920x1200 toroidal world (4D Clifford torus terrain, 2048-entry Lenia Gaussian LUT nutrients, Q10 thermal heatmap, cellular wildfires, signed pheromones, diffusing carcass) with 20 procedural body plans, 2-tier 32x16x16x8 NEAT neural networks, zero artificial animal respawns, 3-layer offline Web Audio, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do these tools require an account, internet connection, or send telemetry?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. DeckSlab Mini, FoldSlab Mini, and EvoSlab are self-contained single-file HTML applications that open directly via file:/// or in the browser on itch.io with zero external network requests, zero signup, zero watermarks, and zero telemetry. Source code and releases are published under the MIT License on GitHub."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
-      --bg: #0d1117;
-      --card-bg: #161b22;
-      --border: #30363d;
-      --text: #c9d1d9;
-      --heading: #f0f6fc;
-      --accent: #58a6ff;
-      --tag-bg: #21262d;
+      --yellow: #FFE600;
+      --butter: #FFF6B3;
+      --white: #FFFFFF;
+      --pink: #FF2E93;
+      --magenta: #B8005C;
+      --black: #000000;
+      --font: "Space Mono", "Cascadia Mono", Consolas, "Courier New", monospace;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border-radius: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 2rem 1rem;
+      font-family: var(--font);
+      background-color: var(--butter);
+      background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+      color: var(--black);
+      line-height: 1.55;
+      padding: 20px 16px 48px;
     }
-    .container { max-width: 900px; margin: 0 auto; }
-    header { text-align: center; margin-bottom: 3rem; }
-    header h1 { font-size: 2.5rem; color: var(--heading); margin-bottom: 0.5rem; }
-    header p { font-size: 1.2rem; color: #8b949e; }
-    .badges { margin-top: 1rem; display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; }
-    .badge { background: var(--tag-bg); border: 1px solid var(--border); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.85rem; color: var(--accent); text-decoration: none; }
-    h2 { font-size: 1.6rem; color: var(--heading); margin: 2rem 0 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
-    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 1.5rem; transition: transform 0.2s, border-color 0.2s; display: flex; flex-direction: column; justify-content: space-between; }
-    .card:hover { transform: translateY(-3px); border-color: var(--accent); }
-    .card h3 { color: var(--heading); margin-bottom: 0.5rem; font-size: 1.2rem; }
-    .card p { color: #8b949e; font-size: 0.95rem; margin-bottom: 1rem; flex-grow: 1; }
-    .card-footer { display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: #8b949e; }
-    .card-footer a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    .card-footer a:hover { text-decoration: underline; }
-    #api-status { font-size: 0.9rem; color: #8b949e; margin-bottom: 1rem; }
-    footer { text-align: center; margin-top: 4rem; color: #8b949e; font-size: 0.85rem; border-top: 1px solid var(--border); padding-top: 1.5rem; }
+
+    a {
+      color: var(--magenta);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover, a:focus-visible {
+      background-color: var(--yellow);
+      color: var(--black);
+      outline: 2px solid var(--black);
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: var(--yellow);
+      border: 4px solid var(--black);
+      box-shadow: 6px 6px 0 0 var(--black);
+      padding: 28px 24px;
+      margin-bottom: 28px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .brand-mark {
+      display: inline-block;
+      background: var(--black);
+      color: var(--yellow);
+      padding: 6px 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .nav a {
+      background: var(--white);
+      color: var(--black);
+      border: 3px solid var(--black);
+      padding: 4px 10px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      box-shadow: 2px 2px 0 0 var(--black);
+    }
+
+    .nav a:hover {
+      background: var(--pink);
+      color: var(--black);
+    }
+
+    h1 {
+      font-size: clamp(1.6rem, 3.6vw, 2.5rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-lead {
+      font-size: 1rem;
+      max-width: 78ch;
+      margin-bottom: 18px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      background: var(--white);
+      border: 3px solid var(--black);
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .pill-pink {
+      background: var(--pink);
+      color: var(--black);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 36px 0 18px;
+    }
+
+    .section-num {
+      background: var(--black);
+      color: var(--yellow);
+      padding: 4px 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      border-bottom: 4px solid var(--black);
+      padding-bottom: 2px;
+    }
+
+    .tool-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 860px) {
+      .tool-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .card {
+      background: var(--white);
+      border: 4px solid var(--black);
+      box-shadow: 5px 5px 0 0 var(--black);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card-tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--yellow);
+      border: 2px solid var(--black);
+      padding: 2px 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .badge-mit {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .card h3 {
+      font-size: 1.45rem;
+      line-height: 1.15;
+    }
+
+    .card-sub {
+      font-size: 0.86rem;
+      font-weight: 700;
+      background: var(--butter);
+      border: 2px solid var(--black);
+      padding: 6px 8px;
+    }
+
+    .alt-line {
+      font-size: 0.82rem;
+      border-left: 4px solid var(--pink);
+      padding-left: 8px;
+    }
+
+    .card ul {
+      list-style: square;
+      padding-left: 18px;
+      font-size: 0.84rem;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex-grow: 1;
+    }
+
+    .cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 9px 12px;
+      border: 3px solid var(--black);
+      box-shadow: 3px 3px 0 0 var(--black);
+      color: var(--black);
+      background: var(--white);
+    }
+
+    .btn-primary {
+      background: var(--pink);
+      color: var(--black);
+    }
+
+    .btn-secondary {
+      background: var(--yellow);
+      color: var(--black);
+    }
+
+    .btn:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 0 var(--black);
+      background: var(--black);
+      color: var(--yellow);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--white);
+      border: 4px solid var(--black);
+      box-shadow: 5px 5px 0 0 var(--black);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      min-width: 680px;
+    }
+
+    th, td {
+      border: 2px solid var(--black);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--yellow);
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 760px) {
+      .faq-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 3px solid var(--black);
+      box-shadow: 4px 4px 0 0 var(--black);
+      padding: 16px;
+    }
+
+    .faq-item h3 {
+      font-size: 0.96rem;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .faq-item p {
+      font-size: 0.84rem;
+    }
+
+    .legacy-box {
+      background: var(--white);
+      border: 3px solid var(--black);
+      padding: 14px 16px;
+      margin-top: 28px;
+      font-size: 0.82rem;
+    }
+
+    .legacy-box strong {
+      text-transform: uppercase;
+    }
+
+    footer {
+      margin-top: 32px;
+      background: var(--black);
+      color: var(--yellow);
+      border: 4px solid var(--black);
+      padding: 20px;
+      font-size: 0.84rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    footer a {
+      color: var(--yellow);
+    }
+
+    footer a:hover {
+      background: var(--pink);
+      color: var(--black);
+      outline: none;
+    }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>minh27ten</h1>
-      <p>Developer Portfolio & GitHub API Showcase</p>
-      <div class="badges">
-        <a href="https://github.com/minh27ten" class="badge">GitHub @minh27ten</a>
-        <span class="badge">GitHub Pro</span>
-        <span class="badge">Open Source Developer</span>
+  <div class="wrap" id="top">
+    <header class="hero">
+      <div class="hero-top">
+        <span class="brand-mark">MINH27TEN // OFFLINE HTML TOOLS</span>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#deckslab">DeckSlab</a>
+          <a href="#foldslab">FoldSlab</a>
+          <a href="#evoslab">EvoSlab</a>
+          <a href="#compare">Compare</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+      <h1>Offline Single-File HTML Tools for Tabletop, Zines &amp; ALife</h1>
+      <p class="hero-lead">
+        Zero-signup creative workbenches and simulation sandboxes that run straight in your browser or locally off <code>file:///</code>. Zero external requests, zero watermarks, zero telemetry. MIT open-source code and releases on GitHub, instant browser play on itch.io.
+      </p>
+      <div class="pill-row">
+        <span class="pill pill-pink">100% Offline HTML</span>
+        <span class="pill">Zero Signup</span>
+        <span class="pill">Zero Telemetry</span>
+        <span class="pill">MIT License</span>
+        <span class="pill">No Watermarks</span>
       </div>
     </header>
 
-    <section>
-      <h2>Featured Projects</h2>
-      <div class="grid">
-        <div class="card">
-          <div>
-            <h3>CircuitLab</h3>
-            <p>100% client-side DC, AC steady-state, transient, and 3-phase power system circuit simulator powered by Modified Nodal Analysis (Web & standalone Windows .exe).</p>
-          </div>
-          <div class="card-footer">
-            <span>TypeScript · MIT</span>
-            <a href="https://github.com/minh27ten/CircuitLab" target="_blank">View Code →</a>
-          </div>
-        </div>
-        <div class="card">
-          <div>
-            <h3>Mo_phong_mach_dien</h3>
-            <p>Phần mềm mô phỏng mạch điện DC, AC xác lập, quá độ và hệ thống điện 3 pha theo phương pháp MNA (chạy 100% trên trình duyệt & bản Windows .exe độc lập).</p>
-          </div>
-          <div class="card-footer">
-            <span>TypeScript · MIT</span>
-            <a href="https://github.com/minh27ten/Mo_phong_mach_dien" target="_blank">View Code →</a>
-          </div>
-        </div>
-        <div class="card">
-          <div>
-            <h3>hust-control-studio</h3>
-            <p>Interactive workbench for Linear Control Theory (Mason Signal-Flow Graph reduction, pole-zero stability, state-space to TF, bilingual EN/VI, standalone Windows builds).</p>
-          </div>
-          <div class="card-footer">
-            <span>HTML / JavaScript</span>
-            <a href="https://github.com/minh27ten/hust-control-studio" target="_blank">View Code →</a>
-          </div>
-        </div>
-        <div class="card">
-          <div>
-            <h3>gemini-quota-estimator</h3>
-            <p>Open-source tool to analyze prompts and accurately estimate Google Gemini API token usage, cost, and rate-limit consumption before sending requests.</p>
-          </div>
-          <div class="card-footer">
-            <span>Python · MIT</span>
-            <a href="https://github.com/minh27ten/gemini-quota-estimator" target="_blank">View Code →</a>
-          </div>
-        </div>
+    <main>
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2>Core Tools Directory</h2>
       </div>
-    </section>
 
-    <section>
-      <h2>Live Repositories (GitHub REST API)</h2>
-      <div id="api-status">Fetching live data from GitHub REST API...</div>
-      <div id="live-repos" class="grid"></div>
-    </section>
+      <section class="tool-grid" aria-label="Offline single-file HTML tools">
+        <article class="card" id="deckslab">
+          <div class="card-tag-row">
+            <span class="badge">v1.3.4</span>
+            <span class="badge badge-mit">MIT Core</span>
+          </div>
+          <h3>DeckSlab</h3>
+          <div class="card-sub">Offline Visual Card &amp; Deck Workbench</div>
+          <p class="alt-line"><strong>Alternative to:</strong> nanDECK scripting, Dextrous, Component Studio (single-card offline workflow).</p>
+          <ul>
+            <li>WYSIWYG card editor with snap guides, custom sizes (25-220 mm), and POD bleed presets (Standard 2.5 mm, MPC 3.05 mm, TGC/DriveThru 3.175 mm).</li>
+            <li>Rich card markup with inline <code>{TOKEN}</code> SVG/PNG icons (up to 32 custom), color tags, and up to 8 custom fonts.</li>
+            <li>Interactive 2D-to-3D foil preview with 600 DPI Foil Snapshot PNG and 3.6s looping WebM turntable export.</li>
+            <li>300 DPI PNG export with CRC-checked <code>pHYs</code> metadata, WebP, fail-closed SVG sanitizer, and 24 local workspace slots.</li>
+          </ul>
+          <div class="cta-stack">
+            <a class="btn btn-primary" href="https://minh27ten.itch.io/deckslab">Play Free in Browser (itch.io)</a>
+            <a class="btn btn-secondary" href="https://github.com/minh27ten/deckslab">MIT Source &amp; Releases (GitHub)</a>
+            <a class="btn" href="https://www.youtube.com/watch?v=d4HcfUSxe-Q">Watch 1080p60 Demo (YouTube)</a>
+          </div>
+        </article>
+
+        <article class="card" id="foldslab">
+          <div class="card-tag-row">
+            <span class="badge">v0.3.3</span>
+            <span class="badge badge-mit">MIT Core</span>
+          </div>
+          <h3>FoldSlab</h3>
+          <div class="card-sub">Offline TTRPG Zine &amp; Pamphlet Workbench</div>
+          <p class="alt-line"><strong>Alternative to:</strong> Homebrewery, GM Binder, Affinity/Scribus (for quick trifold &amp; one-page handouts).</p>
+          <ul>
+            <li>8 paper formats across Trifold (6-panel), Bi-Fold (4-panel), One-Page Landscape, and One-Page Portrait (A4 &amp; US Letter).</li>
+            <li>Interactive 3D Fold Preview (C-Fold, Z-Fold, Bi-Fold) with 0-100% fold slider and 3D PNG mockup export.</li>
+            <li>TTRPG blocks: clickable <code>d4-d20</code> roll tables, OSR/5E/Cairn/Mork Borg/Mothership/Blades statblocks, clocks, checklists, and procedural dungeon/hex maps with pins.</li>
+            <li>300 DPI Print Spread PNG, Digital Reader PDF, Low-Ink B&amp;W draft toggle, custom <code>{ICON}</code>/font libraries, and fail-closed SVG sanitizer.</li>
+          </ul>
+          <div class="cta-stack">
+            <a class="btn btn-primary" href="https://minh27ten.itch.io/foldslab">Play Free in Browser (itch.io)</a>
+            <a class="btn btn-secondary" href="https://github.com/minh27ten/foldslab">MIT Source &amp; Releases (GitHub)</a>
+            <a class="btn" href="https://www.youtube.com/watch?v=SLlNuNa7Uqw">Watch 1080p60 Demo (YouTube)</a>
+          </div>
+        </article>
+
+        <article class="card" id="evoslab">
+          <div class="card-tag-row">
+            <span class="badge">v0.15.3</span>
+            <span class="badge badge-mit">MIT Full Open</span>
+          </div>
+          <h3>EvoSlab</h3>
+          <div class="card-sub">Offline Artificial Life &amp; Evolution Simulator</div>
+          <p class="alt-line"><strong>Alternative to:</strong> Cloud-hosted ALife sandboxes and respawn-faked particle toys.</p>
+          <ul>
+            <li>Closed-loop ecology with zero artificial animal respawns across 1x-4x (default 1920x1200) borderless 4D Clifford torus worlds.</li>
+            <li>WebGL2 shader rendering (with Canvas2D fallback), 4 continuous fields (2048-entry Lenia Gaussian LUT nutrients, signed pheromones, hazard, soil-first carcass), Q10 thermal heatmap, and cellular wildfires.</li>
+            <li>2-tier <code>32x16x16x8</code> NEAT neural networks radiating from 3 primordial founders into 20 procedural body plans, HP combat, courtship/gestation, SIR disease, and ectoparasitism.</li>
+            <li>Terrarium Glass mode, Auto-Tour camera, Dual-Core Gen+NEAT inspector, 3-layer offline Web Audio, and pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab.</li>
+          </ul>
+          <div class="cta-stack">
+            <a class="btn btn-primary" href="https://minh27ten.itch.io/evoslab">Run Free in Browser (itch.io)</a>
+            <a class="btn btn-secondary" href="https://github.com/minh27ten/evoslab">MIT Source &amp; Releases (GitHub)</a>
+            <a class="btn" href="https://www.youtube.com/watch?v=Lnav8ZohQZw">Watch 1080p60 Demo (YouTube)</a>
+          </div>
+        </article>
+      </section>
+
+      <div class="section-head" id="compare">
+        <span class="section-num">02</span>
+        <h2>Quick Technical Comparison</h2>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>Primary Use Case</th>
+              <th>Offline Format</th>
+              <th>Key Exports / Tech</th>
+              <th>Replaces</th>
+              <th>Public License</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>DeckSlab</strong> (<code>v1.3.4</code>)</td>
+              <td>Tabletop, TCG &amp; PnP card prototyping</td>
+              <td>Single HTML file (<code>file:///</code>)</td>
+              <td>300 DPI PNG (<code>pHYs</code>), WebP, 600 DPI Foil PNG, 3D Foil WebM, JSON</td>
+              <td>nanDECK, Dextrous, Component Studio</td>
+              <td>MIT (Core)</td>
+            </tr>
+            <tr>
+              <td><strong>FoldSlab</strong> (<code>v0.3.3</code>)</td>
+              <td>TTRPG trifold pamphlets, zines &amp; one-page dungeons</td>
+              <td>Single HTML file (<code>file:///</code>)</td>
+              <td>300 DPI Spread PNG, 3D Fold Mockup PNG, Digital Reader PDF, JSON</td>
+              <td>Homebrewery, GM Binder, Scribus / heavy DTP</td>
+              <td>MIT (Core)</td>
+            </tr>
+            <tr>
+              <td><strong>EvoSlab</strong> (<code>v0.15.3</code>)</td>
+              <td>Artificial life, continuous CA &amp; neuroevolution lab</td>
+              <td>Single HTML file (<code>file:///</code>)</td>
+              <td>WebGL2 + Canvas2D, 32x16x16x8 NEAT, Lenia LUT, PNG, CSV, binary worlds</td>
+              <td>Cloud ALife notebooks &amp; scripted particle toys</td>
+              <td>MIT</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section-head" id="faq">
+        <span class="section-num">03</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <section class="faq-grid" aria-label="Frequently asked questions">
+        <article class="faq-item">
+          <h3>What is a free offline visual alternative to nanDECK and Dextrous for tabletop card prototyping?</h3>
+          <p>DeckSlab Mini (MIT Core) runs directly in the browser or offline from a single HTML file with zero login and zero telemetry. It provides a visual WYSIWYG editor, exact mm sizing (25-220 mm), Standard/MPC/TGC/DriveThru POD bleed presets, inline <code>{TOKEN}</code> SVG/PNG icons, interactive 3D foil preview, and 300 DPI PNG exports with <code>pHYs</code> metadata.</p>
+        </article>
+        <article class="faq-item">
+          <h3>What is a free offline alternative to Homebrewery and GM Binder for trifold TTRPG zines and pamphlets?</h3>
+          <p>FoldSlab Mini (MIT Core) runs offline as a single HTML file with no cloud account and no 5e lock-in. It supports 8 A4 and US Letter layouts (Trifold, Bi-Fold, One-Page Portrait and Landscape), a live 3D C-Fold/Z-Fold/Bi-Fold preview, clickable <code>d4-d20</code> roll tables, multi-system statblocks (OSR, 5E, Cairn, Mork Borg, Mothership, Blades), procedural dungeon and hex maps, Low-Ink test print mode, and 300 DPI spread PNG or Digital Reader PDF exports.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Is there an offline browser artificial life simulator with Lenia continuous fields and evolving NEAT agents?</h3>
+          <p>EvoSlab (MIT) compiles to a single offline HTML file (~1004 KB) with WebGL2 rendering and a Canvas2D fallback. It couples a borderless 1920x1200 toroidal world (4D Clifford torus terrain, 2048-entry Lenia Gaussian LUT nutrients, Q10 thermal heatmap, cellular wildfires, signed pheromones, diffusing carcass) with 20 procedural body plans, 2-tier <code>32x16x16x8</code> NEAT neural networks, zero artificial animal respawns, 3-layer offline Web Audio, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Do these tools require an account, internet connection, or send telemetry?</h3>
+          <p>No. DeckSlab Mini, FoldSlab Mini, and EvoSlab are self-contained single-file HTML applications that open directly via <code>file:///</code> or in the browser on itch.io with zero external network requests, zero signup, zero watermarks, and zero telemetry. Source code and releases are published under the MIT License on GitHub.</p>
+        </article>
+      </section>
+
+      <aside class="legacy-box" aria-label="Earlier open-source engineering repositories">
+        <strong>Other Open-Source Engineering Repos:</strong>
+        <a href="https://github.com/minh27ten/CircuitLab">CircuitLab</a> ·
+        <a href="https://github.com/minh27ten/Mo_phong_mach_dien">Mo_phong_mach_dien</a> ·
+        <a href="https://github.com/minh27ten/hust-control-studio">hust-control-studio</a> ·
+        <a href="https://github.com/minh27ten/gemini-quota-estimator">gemini-quota-estimator</a>
+      </aside>
+    </main>
 
     <footer>
-      <p>© 2026 minh27ten. Hosted on GitHub Pages with live GitHub REST API integration.</p>
+      <div>
+        &copy; 2026 <strong>minh27ten</strong> · Async support: <a href="mailto:minh27ten@gmail.com">minh27ten@gmail.com</a>
+      </div>
+      <div>
+        <a href="https://minh27ten.itch.io/tools">itch.io Tools Hub</a> ·
+        <a href="https://github.com/minh27ten">GitHub</a> ·
+        <a href="https://minh27ten.github.io/llms.txt">llms.txt</a> ·
+        <a href="https://minh27ten.github.io/sitemap.xml">sitemap.xml</a>
+      </div>
     </footer>
   </div>
-
-  <script>
-    async function loadGitHubRepos() {
-      const statusEl = document.getElementById('api-status');
-      const container = document.getElementById('live-repos');
-      try {
-        const res = await fetch('https://api.github.com/users/minh27ten/repos?sort=updated&per_page=6');
-        if (!res.ok) throw new Error('GitHub API HTTP ' + res.status);
-        const repos = await res.json();
-        statusEl.textContent = 'Loaded ' + repos.length + ' repositories dynamically via GitHub REST API.';
-        container.innerHTML = repos.map(r => `
-          <div class="card">
-            <div>
-              <h3>${r.name}</h3>
-              <p>${r.description || 'No description provided.'}</p>
-            </div>
-            <div class="card-footer">
-              <span>${r.language || 'Code'} · ⭐ ${r.stargazers_count} · 🍴 ${r.forks_count}</span>
-              <a href="${r.html_url}" target="_blank">Repo →</a>
-            </div>
-          </div>
-        `).join('');
-      } catch (err) {
-        statusEl.textContent = 'Live GitHub API fetch notice: ' + err.message;
-      }
-    }
-    loadGitHubRepos();
-  </script>
 </body>
 </html>
