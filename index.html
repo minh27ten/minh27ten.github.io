@@ -33,6 +33,7 @@
         "sameAs": [
           "https://minh27ten.itch.io/",
           "https://minh27ten.itch.io/tools",
+          "https://minh27ten.itch.io/custom-tools",
           "https://github.com/minh27ten",
           "https://www.youtube.com/channel/UC8zpAgKUdO1VMwcvdGCFvUQ",
           "https://bsky.app/profile/minh27ten.bsky.social",
@@ -68,7 +69,7 @@
         "@id": "https://minh27ten.github.io/#deckslab-app",
         "name": "DeckSlab",
         "alternateName": "DeckSlab Mini (MIT Core)",
-        "softwareVersion": "1.3.4",
+        "softwareVersion": "1.3.6",
         "applicationCategory": "DesignApplication",
         "applicationSubCategory": "Tabletop Card Game Prototyping Tool",
         "operatingSystem": "Web Browser, Windows, macOS, Linux (Offline file:/// HTML)",
@@ -87,7 +88,7 @@
         "sameAs": [
           "https://minh27ten.itch.io/deckslab",
           "https://github.com/minh27ten/deckslab",
-          "https://www.youtube.com/watch?v=d4HcfUSxe-Q"
+          "https://www.youtube.com/watch?v=In6ka91CdMc"
         ],
         "description": "Offline single-file HTML card and deck workbench built as a local, no-login alternative to nanDECK scripting and cloud card editors like Dextrous. Supports custom card sizes (25-220 mm), Standard/MPC/TGC/DriveThru POD bleed presets, inline {TOKEN} icons, custom fonts, 2D-to-3D foil preview, fail-closed SVG sanitization, and 300 DPI PNG export with pHYs metadata.",
         "featureList": [
@@ -103,7 +104,7 @@
         "@id": "https://minh27ten.github.io/#foldslab-app",
         "name": "FoldSlab",
         "alternateName": "FoldSlab Mini (MIT Core)",
-        "softwareVersion": "0.3.3",
+        "softwareVersion": "0.3.5",
         "applicationCategory": "DesignApplication",
         "applicationSubCategory": "TTRPG Zine and Pamphlet Layout Tool",
         "operatingSystem": "Web Browser, Windows, macOS, Linux (Offline file:/// HTML)",
@@ -122,7 +123,7 @@
         "sameAs": [
           "https://minh27ten.itch.io/foldslab",
           "https://github.com/minh27ten/foldslab",
-          "https://www.youtube.com/watch?v=SLlNuNa7Uqw"
+          "https://www.youtube.com/watch?v=Bi6MB9fYRBA"
         ],
         "description": "Offline single-file HTML TTRPG zine and pamphlet workbench built as a local, no-login alternative to Homebrewery, GM Binder, and heavy DTP suites. Covers 8 A4 and US Letter layouts (Trifold, Bi-Fold, One-Page Portrait/Landscape) with live 3D C-Fold/Z-Fold/Bi-Fold preview, Low-Ink print mode, clickable d4-d20 roll tables, multi-system statblocks, procedural dungeon and hex maps, and 300 DPI PNG and Digital Reader PDF export.",
         "featureList": [
@@ -137,7 +138,7 @@
         "@type": "SoftwareApplication",
         "@id": "https://minh27ten.github.io/#evoslab-app",
         "name": "EvoSlab",
-        "softwareVersion": "0.15.3",
+        "softwareVersion": "0.15.5",
         "applicationCategory": "EducationalApplication",
         "applicationSubCategory": "Artificial Life and Evolution Simulator",
         "operatingSystem": "Web Browser, Windows, macOS, Linux (Offline file:/// HTML)",
@@ -192,7 +193,7 @@
             "name": "Is there an offline browser artificial life simulator with Lenia continuous fields and evolving NEAT agents?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "EvoSlab (MIT) compiles to a single offline HTML file (~1004 KB) with WebGL2 rendering and a Canvas2D fallback. It couples a borderless 1920x1200 toroidal world (4D Clifford torus terrain, 2048-entry Lenia Gaussian LUT nutrients, Q10 thermal heatmap, cellular wildfires, signed pheromones, diffusing carcass) with 20 procedural body plans, 2-tier 32x16x16x8 NEAT neural networks, zero artificial animal respawns, 3-layer offline Web Audio, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab."
+              "text": "EvoSlab (MIT) compiles to a single offline HTML file (~1011 KB) with WebGL2 rendering and a Canvas2D fallback. It couples a borderless 1920x1200 toroidal world (4D Clifford torus terrain, 2048-entry Lenia Gaussian LUT nutrients, Q10 thermal heatmap, cellular wildfires, signed pheromones, diffusing carcass) with 20 procedural body plans, 2-tier 32x16x16x8 NEAT neural networks, zero artificial animal respawns, 3-layer offline Web Audio, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab."
             }
           },
           {
@@ -533,6 +534,48 @@
       font-size: 0.84rem;
     }
 
+    .custom-box {
+      background: var(--white);
+      border: 4px solid var(--black);
+      box-shadow: 5px 5px 0 0 var(--black);
+      padding: 20px;
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 760px) {
+      .custom-box {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+    }
+
+    .custom-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 68ch;
+    }
+
+    .custom-copy h3 {
+      font-size: 1.2rem;
+      line-height: 1.25;
+      text-transform: uppercase;
+    }
+
+    .custom-copy p {
+      font-size: 0.86rem;
+    }
+
+    .custom-box .btn {
+      flex-shrink: 0;
+      min-width: 240px;
+    }
+
     .legacy-box {
       background: var(--white);
       border: 3px solid var(--black);
@@ -608,6 +651,7 @@
           <a href="#foldslab">FoldSlab</a>
           <a href="#evoslab">EvoSlab</a>
           <a href="#compare">Compare</a>
+          <a href="#custom-tools">Custom Tools</a>
           <a href="#faq">FAQ</a>
         </nav>
       </div>
@@ -633,7 +677,7 @@
       <section class="tool-grid" aria-label="Offline single-file HTML tools">
         <article class="card" id="deckslab">
           <div class="card-tag-row">
-            <span class="badge">v1.3.4</span>
+            <span class="badge">v1.3.6</span>
             <span class="badge badge-mit">MIT Core</span>
           </div>
           <h3>DeckSlab</h3>
@@ -648,13 +692,13 @@
           <div class="cta-stack">
             <a class="btn btn-primary" href="https://minh27ten.itch.io/deckslab">Play Free in Browser (itch.io)</a>
             <a class="btn btn-secondary" href="https://github.com/minh27ten/deckslab">MIT Source &amp; Releases (GitHub)</a>
-            <a class="btn" href="https://www.youtube.com/watch?v=d4HcfUSxe-Q">Watch 1080p60 Demo (YouTube)</a>
+            <a class="btn" href="https://www.youtube.com/watch?v=In6ka91CdMc">Watch 1080p60 Demo (YouTube)</a>
           </div>
         </article>
 
         <article class="card" id="foldslab">
           <div class="card-tag-row">
-            <span class="badge">v0.3.3</span>
+            <span class="badge">v0.3.5</span>
             <span class="badge badge-mit">MIT Core</span>
           </div>
           <h3>FoldSlab</h3>
@@ -669,13 +713,13 @@
           <div class="cta-stack">
             <a class="btn btn-primary" href="https://minh27ten.itch.io/foldslab">Play Free in Browser (itch.io)</a>
             <a class="btn btn-secondary" href="https://github.com/minh27ten/foldslab">MIT Source &amp; Releases (GitHub)</a>
-            <a class="btn" href="https://www.youtube.com/watch?v=SLlNuNa7Uqw">Watch 1080p60 Demo (YouTube)</a>
+            <a class="btn" href="https://www.youtube.com/watch?v=Bi6MB9fYRBA">Watch 1080p60 Demo (YouTube)</a>
           </div>
         </article>
 
         <article class="card" id="evoslab">
           <div class="card-tag-row">
-            <span class="badge">v0.15.3</span>
+            <span class="badge">v0.15.5</span>
             <span class="badge badge-mit">MIT Full Open</span>
           </div>
           <h3>EvoSlab</h3>
@@ -714,7 +758,7 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>DeckSlab</strong> (<code>v1.3.4</code>)</td>
+              <td><strong>DeckSlab</strong> (<code>v1.3.6</code>)</td>
               <td>Tabletop, TCG &amp; PnP card prototyping</td>
               <td>Single HTML file (<code>file:///</code>)</td>
               <td>300 DPI PNG (<code>pHYs</code>), WebP, 600 DPI Foil PNG, 3D Foil WebM, JSON</td>
@@ -722,7 +766,7 @@
               <td>MIT (Core)</td>
             </tr>
             <tr>
-              <td><strong>FoldSlab</strong> (<code>v0.3.3</code>)</td>
+              <td><strong>FoldSlab</strong> (<code>v0.3.5</code>)</td>
               <td>TTRPG trifold pamphlets, zines &amp; one-page dungeons</td>
               <td>Single HTML file (<code>file:///</code>)</td>
               <td>300 DPI Spread PNG, 3D Fold Mockup PNG, Digital Reader PDF, JSON</td>
@@ -730,7 +774,7 @@
               <td>MIT (Core)</td>
             </tr>
             <tr>
-              <td><strong>EvoSlab</strong> (<code>v0.15.3</code>)</td>
+              <td><strong>EvoSlab</strong> (<code>v0.15.5</code>)</td>
               <td>Artificial life, continuous CA &amp; neuroevolution lab</td>
               <td>Single HTML file (<code>file:///</code>)</td>
               <td>WebGL2 + Canvas2D, 32x16x16x8 NEAT, Lenia LUT, PNG, CSV, binary worlds</td>
@@ -757,12 +801,21 @@
         </article>
         <article class="faq-item">
           <h3>Is there an offline browser artificial life simulator with Lenia continuous fields and evolving NEAT agents?</h3>
-          <p>EvoSlab (MIT) compiles to a single offline HTML file (~1004 KB) with WebGL2 rendering and a Canvas2D fallback. It couples a borderless 1920x1200 toroidal world (4D Clifford torus terrain, 2048-entry Lenia Gaussian LUT nutrients, Q10 thermal heatmap, cellular wildfires, signed pheromones, diffusing carcass) with 20 procedural body plans, 2-tier <code>32x16x16x8</code> NEAT neural networks, zero artificial animal respawns, 3-layer offline Web Audio, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab.</p>
+          <p>EvoSlab (MIT) compiles to a single offline HTML file (~1011 KB) with WebGL2 rendering and a Canvas2D fallback. It couples a borderless 1920x1200 toroidal world (4D Clifford torus terrain, 2048-entry Lenia Gaussian LUT nutrients, Q10 thermal heatmap, cellular wildfires, signed pheromones, diffusing carcass) with 20 procedural body plans, 2-tier <code>32x16x16x8</code> NEAT neural networks, zero artificial animal respawns, 3-layer offline Web Audio, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab.</p>
         </article>
         <article class="faq-item">
           <h3>Do these tools require an account, internet connection, or send telemetry?</h3>
           <p>No. DeckSlab Mini, FoldSlab Mini, and EvoSlab are self-contained single-file HTML applications that open directly via <code>file:///</code> or in the browser on itch.io with zero external network requests, zero signup, zero watermarks, and zero telemetry. Source code and releases are published under the MIT License on GitHub.</p>
         </article>
+      </section>
+
+      <section class="custom-box" id="custom-tools" aria-label="Custom offline browser tools">
+        <div class="custom-copy">
+          <div><span class="badge">Custom Builds // Async</span></div>
+          <h3>Need a Custom Offline Browser Tool?</h3>
+          <p>Single-file HTML mini-tools built to order for tabletop designers, TTRPG writers, and indie makers. Runs offline from <code>file:///</code> with zero accounts, zero servers, and async quotes via <a href="mailto:minh27ten@gmail.com">minh27ten@gmail.com</a>.</p>
+        </div>
+        <a class="btn btn-primary" href="https://minh27ten.itch.io/custom-tools">Open Custom Tool Request Builder (itch.io)</a>
       </section>
 
       <aside class="legacy-box" aria-label="Earlier open-source engineering repositories">
@@ -780,6 +833,7 @@
       </div>
       <div>
         <a href="https://minh27ten.itch.io/tools">itch.io Tools Hub</a> ·
+        <a href="https://minh27ten.itch.io/custom-tools">Custom Tools</a> ·
         <a href="https://github.com/minh27ten">GitHub</a> ·
         <a href="https://minh27ten.github.io/llms.txt">llms.txt</a> ·
         <a href="https://minh27ten.github.io/sitemap.xml">sitemap.xml</a>

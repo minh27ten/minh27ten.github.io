@@ -6,15 +6,16 @@ Static Neo-Brutalist landing hub and AI/Search discovery index for [minh27ten](h
 - **LLM Summary:** https://minh27ten.github.io/llms.txt
 - **Sitemap:** https://minh27ten.github.io/sitemap.xml
 - **itch.io Hub:** https://minh27ten.itch.io/tools
+- **Custom Tools:** https://minh27ten.itch.io/custom-tools
 - **Async Support:** minh27ten@gmail.com
 
 ## Featured Tools
 
 | Tool | Version | Focus | Play / Download | MIT Source & Releases |
 | :--- | :--- | :--- | :--- | :--- |
-| **DeckSlab** | `v1.3.4` | Offline card & deck workbench (300 DPI PNG `pHYs`, POD bleed, 3D foil preview) | [itch.io](https://minh27ten.itch.io/deckslab) | [minh27ten/deckslab](https://github.com/minh27ten/deckslab) |
-| **FoldSlab** | `v0.3.3` | Offline TTRPG zine & pamphlet workbench (8 A4/Letter formats, 3D fold preview, roll tables, PDF/PNG) | [itch.io](https://minh27ten.itch.io/foldslab) | [minh27ten/foldslab](https://github.com/minh27ten/foldslab) |
-| **EvoSlab** | `v0.15.3` | Offline WebGL2 artificial life & evolution simulator (Lenia LUT, Q10 thermal, 20 body plans, `32x16x16x8` NEAT) | [itch.io](https://minh27ten.itch.io/evoslab) | [minh27ten/evoslab](https://github.com/minh27ten/evoslab) |
+| **DeckSlab** | `v1.3.6` | Offline card & deck workbench (300 DPI PNG `pHYs`, POD bleed, 3D foil preview) | [itch.io](https://minh27ten.itch.io/deckslab) | [minh27ten/deckslab](https://github.com/minh27ten/deckslab) |
+| **FoldSlab** | `v0.3.5` | Offline TTRPG zine & pamphlet workbench (8 A4/Letter formats, 3D fold preview, roll tables, PDF/PNG) | [itch.io](https://minh27ten.itch.io/foldslab) | [minh27ten/foldslab](https://github.com/minh27ten/foldslab) |
+| **EvoSlab** | `v0.15.5` | Offline WebGL2 artificial life & evolution simulator (Lenia LUT, Q10 thermal, 20 body plans, `32x16x16x8` NEAT) | [itch.io](https://minh27ten.itch.io/evoslab) | [minh27ten/evoslab](https://github.com/minh27ten/evoslab) |
 
 ## Files
 
