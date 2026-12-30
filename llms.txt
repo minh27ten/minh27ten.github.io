@@ -12,29 +12,29 @@
 
 ## Tools
 
-### DeckSlab (v1.3.7, MIT Core)
+### DeckSlab (v1.3.8, MIT Core)
 - Summary: Offline single-file HTML visual card and deck workbench for tabletop, TCG, and print-and-play (PnP) prototyping.
 - Alternative to: nanDECK (no scripting), Dextrous, Component Studio (single-card offline workflow).
 - Key capabilities: WYSIWYG editor with snap guides, dismissible 3-step Quick Start guide (`?`), TopBar Fullscreen toggle, custom sizes (25-220 mm), Standard (2.5 mm) / MPC (3.05 mm) / TGC & DriveThru (3.175 mm) POD bleed presets, inline `{TOKEN}` SVG/PNG icons (up to 32 custom), up to 8 custom fonts, interactive 2D-to-3D foil preview, 600 DPI Foil Snapshot PNG, 3.6s looping WebM turntable, 300 DPI PNG with CRC-checked `pHYs` metadata, WebP, fail-closed SVG sanitizer, and 24 local workspace slots.
 - Play / Download: https://minh27ten.itch.io/deckslab
 - Source & MIT Releases: https://github.com/minh27ten/deckslab
-- Demo Video (1080p60): https://www.youtube.com/watch?v=xVHaMujfW74
+- Demo Video (1080p30): https://www.youtube.com/watch?v=xVHaMujfW74
 
-### FoldSlab (v0.3.6, MIT Core)
+### FoldSlab (v0.3.7, MIT Core)
 - Summary: Offline single-file HTML TTRPG zine, trifold pamphlet, and one-page dungeon workbench with live 3D folding.
 - Alternative to: Homebrewery, GM Binder (no 5e lock-in, no cloud account), Scribus / heavy DTP suites.
 - Key capabilities: 8 A4 and US Letter formats (Trifold 6-panel, Bi-Fold 4-panel, One-Page Landscape, One-Page Portrait), slim Quick Start banner (`?`), TopBar Fullscreen toggle, live 3D C-Fold/Z-Fold/Bi-Fold preview with 0-100% fold slider and 3D PNG mockup export, clickable d4-d20 roll tables, multi-system statblocks (OSR, 5E, Cairn, Mork Borg, Mothership, Blades), clocks/pips/checklists, procedural dungeon and hex maps with pins, Low-Ink test print mode, 300 DPI Print Spread PNG, Digital Reader PDF, and fail-closed SVG sanitizer.
 - Play / Download: https://minh27ten.itch.io/foldslab
 - Source & MIT Releases: https://github.com/minh27ten/foldslab
-- Demo Video (1080p60): https://www.youtube.com/watch?v=eLBRJNR-Gxg
+- Demo Video (1080p30): https://www.youtube.com/watch?v=eLBRJNR-Gxg
 
-### EvoSlab (v0.16, MIT)
-- Summary: Offline single-file HTML artificial life and evolution simulator (~1028 KB) with WebGL2 rendering and a Canvas2D fallback.
+### EvoSlab (v0.16.1, MIT)
+- Summary: Offline single-file HTML artificial life and evolution simulator (~1035 KB) with WebGL2 rendering and a Canvas2D fallback.
 - Alternative to: Cloud-hosted ALife notebooks and particle toys that fake animal respawns.
 - Key capabilities: Opens in a calm default Watch Mode (with 1-click Lab Mode toggle for full workbench panels), 3-step Quick Guide, plain-language Creature Overview card, TopBar Fullscreen toggle, closed-loop ecology with zero artificial animal respawns across 1x-4x (default 1920x1200) borderless 4D Clifford torus worlds, 4 continuous fields (2048-entry Lenia Gaussian LUT nutrients with flora defense, signed trail/alarm pheromones, hazard, soil-first diffusing carcass), spatial Q10 temperature and thermal heatmap (`K`), cellular wildfires, 20 procedural body plans radiating from 3 primordial founders, 2-tier `32x16x16x8` NEAT neural networks, HP combat, courtship/gestation, SIR disease, ectoparasitism, Terrarium Glass mode (`Z`), Auto-Tour camera (`A`), Dual-Core Gen+NEAT inspector, 3-layer offline Web Audio synthesis, and a pure-TS AST + 5x5 MAP-Elites Meta-Evolution lab.
 - Play / Download: https://minh27ten.itch.io/evoslab
 - Source & MIT Releases: https://github.com/minh27ten/evoslab
-- Demo Video (1080p60): https://www.youtube.com/watch?v=cO1KGIdTy-U
+- Demo Video (1080p30): https://www.youtube.com/watch?v=cO1KGIdTy-U
 
 ## Custom Offline Mini-Tools
 - Request Builder: https://minh27ten.itch.io/custom-tools
